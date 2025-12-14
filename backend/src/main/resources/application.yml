@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+weather:
+  api:
+    baseUrl: https://api.openweathermap.org/data/2.5/forecast
+    key: ${WEATHER_API_KEY:}
+    defaultUnits: ${DEFAULT_UNITS:metric}
+    cnt: 24
+  offlineDefault: ${OFFLINE_DEFAULT:false}
+  cacheTtlMs: ${CACHE_TTL_MS:600000}
+  cb:
+    maxFailures: ${CB_MAX_FAILURES:3}
+    cooldownMs: ${CB_COOLDOWN_MS:60000}

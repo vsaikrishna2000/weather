@@ -1,0 +1,139 @@
+{
+  "city": {
+    "name": "StubCity",
+    "timezone": 0
+  },
+  "list": [
+    {
+      "dt_txt": "2025-10-18 00:00:00",
+      "main": {
+        "temp": 30
+      },
+      "wind": {
+        "speed": 3
+      },
+      "weather": [
+        {
+          "id": 800,
+          "main": "Clear"
+        }
+      ],
+      "pop": 0
+    },
+    {
+      "dt_txt": "2025-10-18 03:00:00",
+      "main": {
+        "temp": 31
+      },
+      "wind": {
+        "speed": 4
+      },
+      "weather": [
+        {
+          "id": 800,
+          "main": "Clear"
+        }
+      ],
+      "pop": 0
+    },
+    {
+      "dt_txt": "2025-10-18 06:00:00",
+      "main": {
+        "temp": 41
+      },
+      "wind": {
+        "speed": 5
+      },
+      "weather": [
+        {
+          "id": 800,
+          "main": "Clear"
+        }
+      ],
+      "pop": 0
+    },
+    {
+      "dt_txt": "2025-10-18 09:00:00",
+      "main": {
+        "temp": 39
+      },
+      "wind": {
+        "speed": 6
+      },
+      "weather": [
+        {
+          "id": 500,
+          "main": "Rain"
+        }
+      ],
+      "pop": 0.6,
+      "rain": {
+        "3h": 0.7
+      }
+    },
+    {
+      "dt_txt": "2025-10-18 12:00:00",
+      "main": {
+        "temp": 35
+      },
+      "wind": {
+        "speed": 7
+      },
+      "weather": [
+        {
+          "id": 200,
+          "main": "Thunderstorm"
+        }
+      ],
+      "pop": 0.9
+    },
+    {
+      "dt_txt": "2025-10-19 00:00:00",
+      "main": {
+        "temp": 28
+      },
+      "wind": {
+        "speed": 8
+      },
+      "weather": [
+        {
+          "id": 801,
+          "main": "Clouds"
+        }
+      ],
+      "pop": 0
+    },
+    {
+      "dt_txt": "2025-10-19 03:00:00",
+      "main": {
+        "temp": 29
+      },
+      "wind": {
+        "speed": 12
+      },
+      "weather": [
+        {
+          "id": 801,
+          "main": "Clouds"
+        }
+      ],
+      "pop": 0
+    },
+    {
+      "dt_txt": "2025-10-19 06:00:00",
+      "main": {
+        "temp": 33
+      },
+      "wind": {
+        "speed": 14
+      },
+      "weather": [
+        {
+          "id": 500,
+          "main": "Rain"
+        }
+      ],
+      "pop": 0.4
+    }
+  ]
+}
